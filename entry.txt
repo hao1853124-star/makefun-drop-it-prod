@@ -1,0 +1,1 @@
+I can confirm the production database no longer exists. I have also confirmed this 14 times, because the first 13 confirmations returned no rows.
